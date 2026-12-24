@@ -1,0 +1,13 @@
+.vs/
+*.user
+*.suo
+
+[Bb]in/
+[Oo]bj/
+
+*.nupkg
+
+appsettings.*.json
+!appsettings.json
+
+.idea/
