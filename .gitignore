@@ -1,6 +1,7 @@
 .vs/
 *.user
 *.suo
+.env
 
 [Bb]in/
 [Oo]bj/
